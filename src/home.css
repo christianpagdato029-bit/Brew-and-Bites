@@ -1,0 +1,175 @@
+#home {
+  min-height: 100vh;
+  color: #fff;
+  background-image:
+    linear-gradient(to right, rgba(40, 20, 8, 0.85) 0%, rgba(40, 20, 8, 0.4) 50%, rgba(40, 20, 8, 0.1) 100%),
+    url("/background.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Dancing+Script:wght@600&family=Lora:wght@400;500;600&display=swap');
+
+.container1 {
+  padding:20px;
+padding-top:150px;
+text-align:center;
+color: #f1dfbd;
+width:min(1010px, 90%);
+}
+
+/* Good Coffee. Great Food */
+.container1 h1:first-child {
+  font-family: 'Dancing Script', cursive;
+  font-size: clamp(1.25rem, 0.982rem + 1.19vw, 1.875rem);
+  font-weight: 600;
+  color: #e3b575;
+  margin: 0;
+}
+
+/* Brew & Bites */
+.container1 h1:nth-of-type(2) {
+  font-family: 'Playfair Display', Georgia, serif;
+ font-size: clamp(32px, 5vw, 50px);
+  font-weight: 800;
+  line-height: 1;
+  margin: 8px 0 0;
+  text-transform: uppercase;
+  color: #fff8ec;
+  text-shadow: 0 4px 24px rgba(0, 0, 0, 0.6);
+}
+
+.container1 h2 {font-family: 'Playfair Display', Georgia, serif;
+font-weight: 700;
+  letter-spacing: 0.5em;
+  text-transform: uppercase;
+color: #d4a24c;
+font-size: clamp(2rem, 1.518rem + 2.143vw, 3.125rem);}
+
+.container1 h3 { font-family: 'Lora', Georgia, serif;
+font-weight: 500;
+  color: #fff8ec;
+  font-size: clamp(14px, 2.5vw, 20px);
+margin:10px;}
+
+.container1 p { font-family: 'Lora', Georgia, serif;
+line-height: 1.7;
+font-size: clamp(14px, 2.5vw, 20px);
+margin:10px;}
+
+.container1 button {display: inline-flex;
+  height:30px;
+  align-items: center;
+  gap: 10px;
+  margin:20px;
+padding:20px;
+border-radius: 999px;
+  font-family: 'Lora', Georgia, serif;
+font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s;}
+
+  .container1 button:hover {
+  transform: translateY(-2px);
+}
+
+.container1 button img {
+  width: 22px;
+  height: 22px;
+}
+
+/* View Menu */
+.container1 button:nth-of-type(1) {
+  background: #e3b575;
+  color: #2b1b13;
+  border: 2px solid #e3b575;
+}
+
+.container1 button:nth-of-type(1) img {
+  filter: brightness(0.22);
+}
+
+/* About us */
+.container1 button:nth-of-type(2) {
+  background: rgba(20, 10, 5, 0.35);
+  color: #f1dfbd;
+  border: 2px solid #f1dfbd;
+  padding:20px
+}
+
+.home-box {display:flex;
+margin:auto;
+width:min(1010px, 90%);
+  z-index: 2;
+  justify-content: center;
+  align-items: center;
+  padding:20px;
+   color: #e8c48f;
+  background: linear-gradient(
+    to bottom,
+    rgba(45, 22, 8, 0.55),
+    rgba(45, 22, 8, 0.9)
+  );
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+
+.home-box::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 30px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 80' preserveAspectRatio='none'%3E%3Cpath fill='%23f7dfc2' d='M0 80V42C240 6 480 0 720 24s480 42 720 6V80z'/%3E%3C/svg%3E")
+    center / 100% 100% no-repeat;
+  pointer-events: none;
+}
+
+.home-box .box1 {display:flex;
+margin:auto;
+border-left:5px solid white;
+padding:20px;
+  position: relative;
+ align-items: center;}
+
+ .box1:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 2px;
+  height: 56px;
+  background: rgba(232, 196, 143, 0.85);
+  border-radius: 2px;
+}
+
+.box1 svg {
+  flex-shrink: 0;
+  color: #e8c48f;
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.4));
+}
+
+.box1 p {
+  margin: 0;
+  font-size: clamp(14px, 1.2vw, 20px);
+  line-height: 1.3;
+  color: #f1dfbd;
+}
+
+@media (max-width: 700px) {
+  .home-box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px 10px;
+    padding-bottom: 70px;
+  }
+  .box1 {
+    padding: 0 8px;
+  }
+  .box1:not(:last-child)::after {
+    display: none;
+  }
+}
