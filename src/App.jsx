@@ -590,12 +590,12 @@ function checkoutsystem() {
               </div>
               <h1>Follow Us</h1>
               <div className="contact-icon">
-                 <a href="https://facebook.com/" target="_blank" rel="noreferrer" aria-label="Facebook" className="social-icon">
+                 <a href="https://www.facebook.com/christian.pagdato.789" target="_blank" rel="noreferrer" aria-label="Facebook" className="social-icon">
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
       <path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H7.9v3h2.6V21h3z" />
     </svg>
   </a>
-  <a href="https://instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram" className="social-icon">
+  <a href="https://www.instagram.com/cheetah_argh/" target="_blank" rel="noreferrer" aria-label="Instagram" className="social-icon">
     <svg
       viewBox="0 0 24 24"
       fill="none"
@@ -610,7 +610,7 @@ function checkoutsystem() {
       <circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none" />
     </svg>
   </a>
-  <a href="https://tiktok.com/" target="_blank" rel="noreferrer" aria-label="TikTok" className="social-icon">
+  <a href="https://www.tiktok.com/@christianpagdato29?lang=en" target="_blank" rel="noreferrer" aria-label="TikTok" className="social-icon">
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
       <path d="M16.6 3c.3 2.4 1.7 3.9 4 4.1v3a7.2 7.2 0 0 1-4-1.2v6.2a6 6 0 1 1-6-6c.3 0 .6 0 .9.1v3.1a3 3 0 1 0 2.1 2.8V3h3z" />
     </svg>

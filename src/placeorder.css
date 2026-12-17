@@ -252,3 +252,69 @@
   .checkout-summary { position: static; }
   .checkout-title { font-size: 1.7rem; }
 }
+
+.pay span {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.pay-icon {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+  color: #b9772f;
+  transition: transform 0.35s ease, color 0.3s ease, filter 0.3s ease;
+}
+
+/* hover */
+.pay:hover span {
+  border-color: #d99a4e;
+  box-shadow: 0 0 18px rgba(217, 154, 78, 0.25);
+}
+
+.pay:hover .pay-icon {
+  transform: translateY(-2px) scale(1.1);
+}
+
+/* napili */
+.pay input:checked + span .pay-icon {
+  color: #2a170d;
+  filter: drop-shadow(0 0 6px rgba(255, 236, 200, 0.9));
+  animation: payPop 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* dumadaang kislap ng liwanag kapag napili */
+.pay span::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 35%, rgba(255, 246, 225, 0.7) 50%, transparent 65%);
+  transform: translateX(-120%);
+  pointer-events: none;
+}
+
+.pay input:checked + span::after {
+  animation: payShine 0.9s ease 0.1s 1;
+}
+
+@keyframes payPop {
+  0%   { transform: scale(0.6) rotate(-12deg); }
+  60%  { transform: scale(1.25) rotate(4deg); }
+  100% { transform: scale(1) rotate(0); }
+}
+
+@keyframes payShine {
+  to { transform: translateX(120%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pay-icon,
+  .pay input:checked + span .pay-icon,
+  .pay input:checked + span::after {
+    animation: none;
+    transition: none;
+  }
+}
