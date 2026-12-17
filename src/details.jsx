@@ -82,8 +82,7 @@ const [reference, setReference] = useState("");
 
         <label className="field">
           <span className="field-label">Delivery Address</span>
-          <textarea rows="3" placeholder="Sabihin mo Address mo, Sabihin mo rin kung may gusto kang sabihin
-          wala pa yung Gcash cash on Delivery muna " required value={address}
+          <textarea rows="3" placeholder="Enter Your Location and sabihin mo Gusto mo sabihin" required value={address}
           onChange={(e) => setAddress(e.target.value)}></textarea>
         </label>
 
